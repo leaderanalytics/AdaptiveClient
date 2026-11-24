@@ -24,16 +24,10 @@
 	<AssemblyName>LeaderAnalytics.AdaptiveClient</AssemblyName>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Autofac" Version="9.1.0" />
-	<PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.6" />
-	<PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.6" />
-	<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.6" />
+    
   </ItemGroup>
   <ItemGroup>
     <None Include="..\icon.png" Pack="true" PackagePath="\" />
     <None Include="..\license" Pack="true" PackagePath="\" />
-  </ItemGroup>
-  <ItemGroup>
-    <PackageReference Update="Nerdbank.GitVersioning" Version="3.9.50" />
   </ItemGroup>
 </Project>
