@@ -1,4 +1,9 @@
 # AdaptiveClient Release Notes
+
+## Version 7.0.0 (2026-12-18)
+* dotnet 11
+* Update dependencies
+
 ## Version 6.0.0 (2026-04-16)
 * dotnet 10
 * Update dependencies

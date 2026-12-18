@@ -1,13 +1,10 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <ItemGroup>
-	  <PackageReference Include="Autofac" Version="9.1.0" />
-	  <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.9" />
-	  <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.9" />
-	  <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.9" /> 
-    <PackageReference Include="Nerdbank.GitVersioning" Condition="!Exists('packages.config')">
-      <PrivateAssets>all</PrivateAssets>
-      <Version>3.6.146</Version>
-    </PackageReference>
+	  <PackageReference Include="Autofac" Version="9.3.5" />
+	  <PackageReference Include="Microsoft.Extensions.Configuration" Version="11.0.1" />
+	  <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="11.0.1" />
+	  <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="11.0.1" /> 
+	  <PackageReference Include="Nerdbank.GitVersioning" Version="3.10.94" />
   </ItemGroup>
 </Project>

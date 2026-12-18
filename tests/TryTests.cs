@@ -236,7 +236,7 @@ public class TryTests : BaseTest
         IContainer container = builder.Build();
 
         IAdaptiveClient<IDummyAPI1> client1 = container.Resolve<IAdaptiveClient<IDummyAPI1>>();
-        Exception ex = Assert.ThrowsAsync<Exception>(async () => await client1.TryAsync(async x => { await Task.Delay(0); x.GetString(); }));
+        Exception ex = Assert.ThrowsAsync<Exception>(async () => await client1.TryAsync(async x => { await Task.Delay(0); x.GetString(); })).Result;
         
         Assert.That(4, Is.EqualTo(((AggregateException)(ex.InnerException)).InnerExceptions.Count));
 
